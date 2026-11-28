@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://www.heavyweightboxing.com/post/kolbeinn-kristinsson-granit-shala-fight-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Heavyweight Boxing</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T18:58:26.203Z</news:publication_date>
+      <news:title><![CDATA[Granit Shala Knocks Out Kolbeinn Kristinsson in Round 8]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://www.heavyweightboxing.com/post/fury-joshua-heavyweight-showdown-betting-markets</loc>
     <news:news>
       <news:publication>
@@ -27,14 +39,26 @@
   </url>
 
   <url>
-    <loc>https://www.heavyweightboxing.com/post/daniel-dubois-joseph-parker-january-30-manchester</loc>
+    <loc>https://www.heavyweightboxing.com/post/emanuel-odiase-mike-perez-fight-report</loc>
     <news:news>
       <news:publication>
         <news:name>Heavyweight Boxing</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-25T22:00:00.000Z</news:publication_date>
-      <news:title><![CDATA[Daniel Dubois vs Joseph Parker: January 30 WBO Title]]></news:title>
+      <news:publication_date>2026-11-27T22:30:00.000Z</news:publication_date>
+      <news:title><![CDATA[Emanuel Odiase Outpoints Mike Perez in Rust, Germany]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://www.heavyweightboxing.com/post/labinot-xhoxhaj-eduardo-giustini-fight-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Heavyweight Boxing</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-27T23:00:00.000Z</news:publication_date>
+      <news:title><![CDATA[Labinot Xhoxhaj Outpoints Giustini to Retain EBU Title]]></news:title>
     </news:news>
   </url>
 </urlset>
