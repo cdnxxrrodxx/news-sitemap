@@ -3,6 +3,18 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
+    <loc>https://www.heavyweightboxing.com/post/agit-kabayel-nelson-hysa-fight-report</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Heavyweight Boxing</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T22:33:28.248Z</news:publication_date>
+      <news:title><![CDATA[Agit Kabayel Stops Nelson Hysa in Two Rounds Before 53,000 in Germany]]></news:title>
+    </news:news>
+  </url>
+
+  <url>
     <loc>https://www.heavyweightboxing.com/post/kolbeinn-kristinsson-granit-shala-fight-report</loc>
     <news:news>
       <news:publication>
@@ -11,30 +23,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T18:58:26.203Z</news:publication_date>
       <news:title><![CDATA[Granit Shala Knocks Out Kolbeinn Kristinsson in Round 8]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.heavyweightboxing.com/post/fury-joshua-heavyweight-showdown-betting-markets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Heavyweight Boxing</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:59:49.777Z</news:publication_date>
-      <news:title><![CDATA[Fury vs Joshua: Heavyweight Betting Markets Explained]]></news:title>
-    </news:news>
-  </url>
-
-  <url>
-    <loc>https://www.heavyweightboxing.com/post/justis-huni-jeamie-tkv-commonwealth-title-cardiff-december-10</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Heavyweight Boxing</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:00:00.000Z</news:publication_date>
-      <news:title><![CDATA[Justis Huni vs Jeamie TKV: December 10 Cardiff Title Fight]]></news:title>
     </news:news>
   </url>
 
