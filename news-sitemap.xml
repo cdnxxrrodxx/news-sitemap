@@ -3,14 +3,14 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
   <url>
-    <loc>https://www.heavyweightboxing.com/post/anthony-joshua-defeats-tyson-fury-in-battle-of-britain</loc>
+    <loc>https://www.heavyweightboxing.com/post/moses-itauma-arslanbek-makhmudov-london-comeback</loc>
     <news:news>
       <news:publication>
         <news:name>Heavyweight Boxing</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T03:12:00.000Z</news:publication_date>
-      <news:title><![CDATA[Anthony Joshua Beats Tyson Fury by Majority Decision]]></news:title>
+      <news:publication_date>2026-12-14T12:35:00.000Z</news:publication_date>
+      <news:title><![CDATA[Moses Itauma vs. Arslanbek Makhmudov Confirmed in London]]></news:title>
     </news:news>
   </url>
 </urlset>
